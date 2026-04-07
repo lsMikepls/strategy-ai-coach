@@ -1,0 +1,339 @@
+{
+    "strategic_intent": "CLIENT will update the vision to be more aspirational about the CITY we want to cultivate for tenants and survivors, doubling down on the focus on tenants and survivors and inspiring the fight for equal justice.",
+    "pillars": [
+        {
+            "name": "Getting more tactical with the use of volunteers for current and future programs",
+            "tactics": [
+                "Develop a new legal-services delivery design to clarify roles for volunteer attorneys and better delineate division of labor between Staff and Volunteer Attorneys.",
+                "Assess the long-term feasibility of a volunteer-driven representation model for programs with a decline in volunteer representation.",
+                "Identify specific volunteer opportunities for CLIENT staff to manage, such as targeting litigation teams and partners for eviction defense work.",
+                "Develop a recruitment strategy to account for attrition among volunteers, ensuring the placement of cases for representation.",
+                "Create firm initiatives or pools of attorneys dedicated to litigation and case acceptance for representation.",
+                "Invest in centralizing all volunteer management staff and functions across CLIENT programs.",
+                "Target training opportunities to increase volunteer understanding of issues and incentivize participation in a 'training ground'.",
+                "Explore staffing models for in-depth substantive training, potentially through a 'leadership academy'."
+            ],
+            "success_indicators": [
+                "% increase in volunteers with specific experience.",
+                "% increase in full case representation.",
+                "% increase of trained attorneys placed on at least one case.",
+                "% increase in volunteer retention.",
+                "% increase in case acceptance."
+            ]
+        },
+        {
+            "name": "Driving more tactical outreach, programming, and impact litigation",
+            "tactics": [
+                "Annually reassess all program and major initiatives using the adopted Strategy Screen and financial/volunteer data to inform decisions about future investment and identify insights for program improvement.",
+                "Strengthen case evaluation, screening, and selection processes.",
+                "Keep track of time spent on cases and efforts within core substantive/geographic areas.",
+                "Conduct a feasibility study for a shift to a more tactical 'impact litigation' approach within relevant programs.",
+                "Use annual housing data to target specific bad-actor landlords in specific neighborhoods.",
+                "Explore creating an 'impact' litigation arm of CLIENT focused on housing.",
+                "Develop staffing models and a fund development strategy for more tactical impact litigation.",
+                "Identify legal partners to support impact litigation efforts with clear roles and responsibilities.",
+                "Use available annual data to identify neighborhoods most in need of legal protection and services for survivors.",
+                "Enhance and expand mobile units and other innovative outreach and access methods to increase survivors' access to legal protection and services in specific neighborhoods."
+            ],
+            "success_indicators": [
+                "% reduction in eviction filings in target neighborhoods.",
+                "% reduction in enrollment turnover rates in target schools.",
+                "Number of advocacy actions for top code enforcement offenders in target neighborhoods.",
+                "Number of survivors reached through outreach efforts.",
+                "Number of tactical/class action lawsuits filed/won.",
+                "Amount raised (or volunteered) to support impact litigation.",
+                "% retention of staff.",
+                "% employee satisfaction ratings."
+            ]
+        },
+        {
+            "name": "Formalizing and expanding the ecosystem of partners",
+            "tactics": [
+                "Standardize partnership and provider referral process to reduce the load on staff and further define distinct 'swim lanes' for CLIENT and its partners.",
+                "Strategically identify and establish expectations with partners to meet the expanded needs of our clients.",
+                "Expand feedback loop with clients to evaluate existing partners and identify new partner needs on a continuous basis.",
+                "Develop new client communication strategies that better set expectations for CLIENT process and representation."
+            ],
+            "success_indicators": [
+                "% increase in wraparound partners.",
+                "% client satisfaction ratings.",
+                "% employee satisfaction ratings.",
+                "% retention of staff.",
+                "% increase in CLIENT partners (wraparound and corporate) annually."
+            ]
+        },
+        {
+            "name": "Convening and influencing the legal community",
+            "tactics": [
+                "Build strategic communications capability within the organization to publish white papers, research, etc. on housing and family law topics and provide guidance for internal stakeholders via talking points and other communication assets.",
+                "Convene the CITY legal/pro bono community on a frequent basis.",
+                "Expand our impact measures to track human services-related outcomes and longer-term impact of target neighborhoods where we provide programming.",
+                "Utilize eviction and other data to better target our outreach and advocacy.",
+                "Better communicate our civic impact to our supporters and volunteer base so that they know the bigger movement of which they are a part."
+            ],
+            "success_indicators": [
+                "Number of published writings shared.",
+                "Number of speaking engagements requested.",
+                "Number of participants convened virtually and in-person.",
+                "Percentage increase in CLIENT partners (wraparound and corporate)."
+            ]
+        }
+    ],
+    "accountability_map": {
+        "Getting more tactical with the use of volunteers for current and future programs": {
+            "Responsible": [
+                "Volunteer Management Leads",
+                "Program Directors"
+            ],
+            "Accountable": [
+                "Deputy Director"
+            ],
+            "Consulted": [
+                "Program Teams",
+                "Executive Director"
+            ],
+            "Informed": [
+                "Board",
+                "Leadership Council",
+                "Strategic Planning Committee"
+            ]
+        },
+        "Driving more tactical outreach, programming, and impact litigation": {
+            "Responsible": [
+                "Program Directors"
+            ],
+            "Accountable": [
+                "Deputy Director"
+            ],
+            "Consulted": [
+                "Executive Director",
+                "Program Teams"
+            ],
+            "Informed": [
+                "Board",
+                "Strategic Planning Committee"
+            ]
+        },
+        "Formalizing and expanding the ecosystem of partners": {
+            "Responsible": [
+                "Director of Community Support & Partnerships",
+                "Program Directors"
+            ],
+            "Accountable": [
+                "Deputy Director"
+            ],
+            "Consulted": [
+                "Executive Director",
+                "Program Teams"
+            ],
+            "Informed": [
+                "Strategic Planning Committee"
+            ]
+        },
+        "Convening and influencing the legal community": {
+            "Responsible": [
+                "Director of Communications",
+                "Executive Director"
+            ],
+            "Accountable": [
+                "Program Directors",
+                "Deputy Director"
+            ],
+            "Consulted": [
+                "Board"
+            ],
+            "Informed": [
+                "Leadership Council",
+                "Program Teams",
+                "Strategic Planning Committee"
+            ]
+        }
+    },
+    "plan_name": "Scrubbed Final Plan (Legal) 2nd",
+    "progress": {
+        "Getting more tactical with the use of volunteers for current and future programs": {
+            "completed": false,
+            "tactics": {
+                "Develop a new legal-services delivery design to clarify roles for volunteer attorneys and better delineate division of labor between Staff and Volunteer Attorneys.": {
+                    "percentage": 0,
+                    "completed": false,
+                    "comments": ""
+                },
+                "Assess the long-term feasibility of a volunteer-driven representation model for programs with a decline in volunteer representation.": {
+                    "percentage": 0,
+                    "completed": false,
+                    "comments": ""
+                },
+                "Identify specific volunteer opportunities for CLIENT staff to manage, such as targeting litigation teams and partners for eviction defense work.": {
+                    "percentage": 0,
+                    "completed": false,
+                    "comments": ""
+                },
+                "Develop a recruitment strategy to account for attrition among volunteers, ensuring the placement of cases for representation.": {
+                    "percentage": 0,
+                    "completed": false,
+                    "comments": ""
+                },
+                "Create firm initiatives or pools of attorneys dedicated to litigation and case acceptance for representation.": {
+                    "percentage": 24,
+                    "completed": false,
+                    "comments": "yessir"
+                },
+                "Invest in centralizing all volunteer management staff and functions across CLIENT programs.": {
+                    "percentage": 23,
+                    "completed": false,
+                    "comments": "blocks"
+                },
+                "Target training opportunities to increase volunteer understanding of issues and incentivize participation in a 'training ground'.": {
+                    "percentage": 0,
+                    "completed": false,
+                    "comments": ""
+                },
+                "Explore staffing models for in-depth substantive training, potentially through a 'leadership academy'.": {
+                    "percentage": 0,
+                    "completed": false,
+                    "comments": ""
+                }
+            }
+        },
+        "Driving more tactical outreach, programming, and impact litigation": {
+            "completed": true,
+            "tactics": {
+                "Annually reassess all program and major initiatives using the adopted Strategy Screen and financial/volunteer data to inform decisions about future investment and identify insights for program improvement.": {
+                    "percentage": 100,
+                    "completed": true,
+                    "comments": ""
+                },
+                "Strengthen case evaluation, screening, and selection processes.": {
+                    "percentage": 100,
+                    "completed": true,
+                    "comments": ""
+                },
+                "Keep track of time spent on cases and efforts within core substantive/geographic areas.": {
+                    "percentage": 100,
+                    "completed": true,
+                    "comments": ""
+                },
+                "Conduct a feasibility study for a shift to a more tactical 'impact litigation' approach within relevant programs.": {
+                    "percentage": 100,
+                    "completed": true,
+                    "comments": ""
+                },
+                "Use annual housing data to target specific bad-actor landlords in specific neighborhoods.": {
+                    "percentage": 100,
+                    "completed": true,
+                    "comments": ""
+                },
+                "Explore creating an 'impact' litigation arm of CLIENT focused on housing.": {
+                    "percentage": 100,
+                    "completed": true,
+                    "comments": ""
+                },
+                "Develop staffing models and a fund development strategy for more tactical impact litigation.": {
+                    "percentage": 100,
+                    "completed": true,
+                    "comments": ""
+                },
+                "Identify legal partners to support impact litigation efforts with clear roles and responsibilities.": {
+                    "percentage": 100,
+                    "completed": true,
+                    "comments": ""
+                },
+                "Use available annual data to identify neighborhoods most in need of legal protection and services for survivors.": {
+                    "percentage": 100,
+                    "completed": true,
+                    "comments": ""
+                },
+                "Enhance and expand mobile units and other innovative outreach and access methods to increase survivors' access to legal protection and services in specific neighborhoods.": {
+                    "percentage": 100,
+                    "completed": true,
+                    "comments": ""
+                }
+            }
+        },
+        "Formalizing and expanding the ecosystem of partners": {
+            "completed": false,
+            "tactics": {
+                "Standardize partnership and provider referral process to reduce the load on staff and further define distinct 'swim lanes' for CLIENT and its partners.": {
+                    "percentage": 23,
+                    "completed": false,
+                    "comments": "I did this fr"
+                },
+                "Strategically identify and establish expectations with partners to meet the expanded needs of our clients.": {
+                    "percentage": 0,
+                    "completed": false,
+                    "comments": ""
+                },
+                "Expand feedback loop with clients to evaluate existing partners and identify new partner needs on a continuous basis.": {
+                    "percentage": 17,
+                    "completed": false,
+                    "comments": "fdasfsdasf"
+                },
+                "Develop new client communication strategies that better set expectations for CLIENT process and representation.": {
+                    "percentage": 0,
+                    "completed": false,
+                    "comments": ""
+                }
+            }
+        },
+        "Convening and influencing the legal community": {
+            "completed": false,
+            "tactics": {
+                "Build strategic communications capability within the organization to publish white papers, research, etc. on housing and family law topics and provide guidance for internal stakeholders via talking points and other communication assets.": {
+                    "percentage": 0,
+                    "completed": false,
+                    "comments": ""
+                },
+                "Convene the CITY legal/pro bono community on a frequent basis.": {
+                    "percentage": 0,
+                    "completed": false,
+                    "comments": ""
+                },
+                "Expand our impact measures to track human services-related outcomes and longer-term impact of target neighborhoods where we provide programming.": {
+                    "percentage": 0,
+                    "completed": false,
+                    "comments": ""
+                },
+                "Utilize eviction and other data to better target our outreach and advocacy.": {
+                    "percentage": 11,
+                    "completed": false,
+                    "comments": "I did adfadfadf"
+                },
+                "Better communicate our civic impact to our supporters and volunteer base so that they know the bigger movement of which they are a part.": {
+                    "percentage": 0,
+                    "completed": false,
+                    "comments": ""
+                }
+            }
+        }
+    },
+    "updates_log": [
+        {
+            "timestamp": "2026-04-07 06:44:40",
+            "updated_by": "Mike",
+            "pillar": "Getting more tactical with the use of volunteers for current and future programs",
+            "tactic": "Create firm initiatives or pools of attorneys dedicated to litigation and case acceptance for representation.",
+            "action": "update",
+            "percentage": 24,
+            "comments": "yessir"
+        },
+        {
+            "timestamp": "2026-04-07 06:48:46",
+            "updated_by": "Monique",
+            "pillar": "Formalizing and expanding the ecosystem of partners",
+            "tactic": "Expand feedback loop with clients to evaluate existing partners and identify new partner needs on a continuous basis.",
+            "action": "update",
+            "percentage": 17,
+            "comments": "fdasfsdasf"
+        },
+        {
+            "timestamp": "2026-04-07 06:50:29",
+            "updated_by": "Johnny",
+            "pillar": "Getting more tactical with the use of volunteers for current and future programs",
+            "tactic": "Invest in centralizing all volunteer management staff and functions across CLIENT programs.",
+            "action": "update",
+            "percentage": 23,
+            "comments": "blocks"
+        }
+    ]
+}

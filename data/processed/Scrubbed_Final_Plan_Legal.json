@@ -1,0 +1,152 @@
+{
+    "strategic_intent": "Update CLIENT's vision to be more aspirational about creating a community that supports tenants and survivors, while maintaining the current mission to inspire the fight for equal justice.",
+    "pillars": [
+        {
+            "name": "Getting more tactical with use of volunteers for current and future programs",
+            "tactics": [
+                "Develop a new legal-services delivery design to clarify roles for volunteer attorneys and delineate division of labor between Staff and Volunteer Attorneys.",
+                "Assess the long-term feasibility of a volunteer-driven representation model for programs with declining volunteer representation.",
+                "Identify specific volunteer opportunities for CLIENT staff to manage, targeting litigation teams and partners for eviction defense work, and non-litigators for less-specific needs.",
+                "Develop a recruitment strategy that accounts for volunteer attrition, establishing firm initiatives or pools of attorneys committed to litigation.",
+                "Invest in centralizing all volunteer management staff and functions across CLIENT programs with dedicated staff.",
+                "Communicate expectations to volunteers regarding time commitment and scope of work for each program.",
+                "Better target training opportunities for volunteer engagement, emphasizing understanding of issues and incentivizing 'training ground.'",
+                "Explore staffing models for in-depth substantive training, including skills-based litigation training and the concept of a 'leadership academy.'"
+            ],
+            "success_indicators": [
+                "% increase in volunteers with specific experience.",
+                "% increase in full case representation.",
+                "% increase of trained attorneys placed on at least one case.",
+                "% increase in volunteer retention.",
+                "% increase in case acceptance."
+            ]
+        },
+        {
+            "name": "Driving more tactical outreach, programming, and impact litigation",
+            "tactics": [
+                "Bring more impact litigation, in the form of class actions or targeting of specific landlords or issues, to supplement current programming.",
+                "Use eviction and other data to better target outreach and advocacy.",
+                "Develop a more tactical litigation and advocacy strategy for tenant-focused work that builds on CLIENT\u2019s individual casework and emphasizes broader and deeper impact on desired community outcomes.",
+                "Use annual housing data to target specific bad-actor landlords in specific neighborhoods.",
+                "Explore creating an 'impact' litigation arm of CLIENT (housing).",
+                "Develop staffing models and fund development strategy for more tactical impact litigation.",
+                "Identify legal partners to support impact litigation efforts with clear roles and responsibilities.",
+                "Expand innovative outreach and access strategies for survivors that build on CLIENT\u2019s existing intimate partner abuse programming."
+            ],
+            "success_indicators": [
+                "% reduction in eviction filings in target neighborhoods.",
+                "% reduction in enrollment turnover rates in target schools.",
+                "# of advocacy actions for top code enforcement offenders in target neighborhoods.",
+                "# of survivors reached through outreach efforts.",
+                "# of tactical/class action lawsuits filed/won.",
+                "$ raised (volunteered) to support impact litigation.",
+                "% retention of staff.",
+                "% employee satisfaction ratings."
+            ]
+        },
+        {
+            "name": "Formalizing and expanding our ecosystem of partners",
+            "tactics": [
+                "Standardize partnership and provider referral process to reduce the load on staff and further define distinct 'swim lanes' for CLIENT and its partners.",
+                "Strategically identify and establish expectations with partners to meet the expanded needs of our clients.",
+                "Expand feedback loop with clients to evaluate existing partners and identify new partner needs on a continuous basis.",
+                "Develop new client communication strategies that better sets expectations for CLIENT process and representation.",
+                "Expand Safe Families Office program approach to client communication to develop CLIENT-wide talking points for expectations for client outcomes."
+            ],
+            "success_indicators": [
+                "% increase in wraparound partners",
+                "% client satisfaction ratings",
+                "% employee satisfaction ratings",
+                "% retention of staff",
+                "% increase in CLIENT partners (wraparound and corporate) annually"
+            ]
+        },
+        {
+            "name": "Convening and influencing the legal community",
+            "tactics": [
+                "Build strategic communications capability within the organization to publish white papers, research, etc. on housing and family law topics and provide guidance for internal stakeholders via talking points and other communication assets.",
+                "Convene the CITY legal/pro bono community on a frequent basis.",
+                "Expand our impact measures to track human services-related outcomes and longer-term impact of target neighborhoods where we provide programming.",
+                "Utilize eviction and other data to better target outreach and advocacy.",
+                "Better communicate civic impact to supporters and volunteer base so they are aware of the movement of which they are a part."
+            ],
+            "success_indicators": [
+                "Number of published writings shared.",
+                "Number of speaking engagements requested.",
+                "Number of participants convened virtually and in-person.",
+                "Percentage increase in CLIENT partners (wraparound and corporate)."
+            ]
+        }
+    ],
+    "accountability_map": {
+        "Getting more tactical with use of volunteers for current and future programs": {
+            "Responsible": [
+                "Volunteer Management Leads",
+                "Program Directors"
+            ],
+            "Accountable": [
+                "Deputy Director"
+            ],
+            "Consulted": [
+                "Program Teams"
+            ],
+            "Informed": [
+                "Executive Director",
+                "Board",
+                "Leadership Council",
+                "Strategic Planning Committee"
+            ]
+        },
+        "Driving more tactical outreach, programming, and impact litigation": {
+            "Responsible": [
+                "Program Directors"
+            ],
+            "Accountable": [
+                "Deputy Director"
+            ],
+            "Consulted": [
+                "Executive Director"
+            ],
+            "Informed": [
+                "Program Teams",
+                "Board",
+                "Strategic Planning Committee"
+            ]
+        },
+        "Formalizing and expanding our ecosystem of partners": {
+            "Responsible": [
+                "Director of Community Support & Partnerships",
+                "Program Directors"
+            ],
+            "Accountable": [
+                "Deputy Director"
+            ],
+            "Consulted": [
+                "Executive Director"
+            ],
+            "Informed": [
+                "Program Teams",
+                "Strategic Planning Committee"
+            ]
+        },
+        "Convening and influencing the legal community": {
+            "Responsible": [
+                "Director of Communications",
+                "Executive Director",
+                "Program Directors"
+            ],
+            "Accountable": [
+                "Deputy Director"
+            ],
+            "Consulted": [
+                "Board",
+                "Leadership Council"
+            ],
+            "Informed": [
+                "Program Teams",
+                "Strategic Planning Committee"
+            ]
+        }
+    },
+    "plan_name": "Scrubbed Final Plan (Legal)"
+}
